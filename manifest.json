@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "PDF Zoom 189%",
+  "version": "1.1",
+  "description": "Todo PDF aberto no Chrome (arquivo local ou site) abre com zoom de página 189% só naquela aba.",
+  "permissions": ["webNavigation", "tabs"],
+  "host_permissions": ["file:///*", "http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
