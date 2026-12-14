@@ -23,7 +23,7 @@ O Chrome mostra o zoom do leitor somado ao zoom de página: com a página em 110
 
 - A barra de ferramentas do leitor também aumenta, porque o zoom é da aba inteira.
 - Vale para URLs que terminam em `.pdf` (arquivos locais, `http` e `https`). PDFs servidos sem essa extensão na URL não são pegos.
-- Se você ajustar o zoom da aba manualmente, a extensão o repõe.
+- O zoom é aplicado na abertura do PDF (e reaplicado por ~1,5 s enquanto ele carrega); depois disso, o que você ajustar manualmente fica.
 
 ## Licença
 

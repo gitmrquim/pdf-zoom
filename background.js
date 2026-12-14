@@ -37,11 +37,4 @@ const filtro = {
 chrome.webNavigation.onCommitted.addListener(aoNavegar("committed"), filtro);
 chrome.webNavigation.onDOMContentLoaded.addListener(aoNavegar("dom"), filtro);
 chrome.webNavigation.onCompleted.addListener(aoNavegar("completed"), filtro);
-
-// O Chrome também reseta o zoom por aba quando ela muda de zoom por conta própria:
-// se numa aba de PDF o zoom voltar ao padrão, reaplica.
-chrome.tabs.onZoomChange.addListener(async ({ tabId, newZoomFactor }) => {
-  if (Math.abs(newZoomFactor - FATOR) < 0.001) return;
-  const tab = await chrome.tabs.get(tabId).catch(() => null);
-  if (tab && /\.pdf(\?|$)/i.test(tab.url || "")) aplicar(tabId, "zoomChange");
-});
+// v1.2: removido o listener tabs.onZoomChange (devolvia a aba a 189% quando o usuário mudava o zoom).
