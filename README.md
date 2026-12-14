@@ -15,9 +15,9 @@ No Chrome, o leitor de PDF não tem zoom padrão configurável, e em alguns comp
 
 ## Mudar o zoom
 
-Em `background.js`, altere `FATOR` (`1.89` = 189%) e recarregue a extensão em `chrome://extensions`.
+Em `chrome://extensions`, abra os **Detalhes** da extensão → **Opções da extensão**, digite o percentual (padrão 189) e clique em Salvar. Vale para os próximos PDFs que você abrir.
 
-O Chrome mostra o zoom do leitor somado ao zoom de página: com a página em 110% (padrão do navegador), um PDF a 100% aparece como 110%. O `FATOR` define o zoom de página aplicado à aba.
+O Chrome mostra o zoom do leitor somado ao zoom de página: com a página em 110% (padrão do navegador), um PDF a 100% aparece como 110%. O valor das opções é o zoom de página aplicado à aba, então o número exibido no leitor depende também do zoom de página que você já usa; ajuste olhando o resultado.
 
 ## Limitações
 

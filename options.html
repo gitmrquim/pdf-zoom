@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>PDF Zoom – opções</title>
+<style>
+  body { font: 14px system-ui, sans-serif; max-width: 460px; margin: 24px; }
+  input { width: 5em; font-size: 14px; padding: 4px; }
+  button { font-size: 14px; padding: 4px 12px; }
+  p.nota { color: #555; }
+  #msg { color: #0a7d2c; margin-left: 8px; }
+</style>
+</head>
+<body>
+<h2>PDF Zoom</h2>
+<p>
+  <label>Zoom dos PDFs: <input id="pct" type="number" min="25" max="500" step="1"> %</label>
+  <button id="salvar">Salvar</button><span id="msg"></span>
+</p>
+<p class="nota">
+  Este é o zoom de <b>página</b> aplicado só na aba do PDF. O número que o leitor mostra
+  é esse valor combinado com o zoom de página que você já usa no Chrome
+  (<code>chrome://settings/appearance</code>), então ajuste olhando o resultado.
+  Vale para os próximos PDFs que você abrir. Padrão: 189.
+</p>
+<script src="options.js"></script>
+</body>
+</html>
